@@ -1,8 +1,9 @@
+import Alert from '@mui/material/Alert'
 import ProductCard from './ProductCard.jsx'
 
 export default function ProductList({ products, onAdd }) {
   if (products.length === 0) {
-    return <p className="products-empty">Товары не найдены. Измените запрос или сбросьте фильтры.</p>
+    return <Alert className="products-empty" severity="info" role="status">Товары не найдены. Измените запрос или сбросьте фильтры.</Alert>
   }
 
   return (

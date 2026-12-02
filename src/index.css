@@ -31,24 +31,14 @@
 }
 
 :root {
-  --paper: #f8f6f0;
-  --ink: #203e33;
-  --muted: #4a5b50;
-  --line: #d9ddd3;
-  --accent: #9b6836;
-  --photo-background: #eeeee6;
+  --paper: var(--mui-palette-background-default);
+  --ink: var(--mui-palette-text-primary);
+  --muted: var(--mui-palette-text-secondary);
+  --line: var(--mui-palette-divider);
+  --panel: var(--mui-palette-shop-panel);
+  --accent: var(--mui-palette-shop-focus);
+  --photo-background: var(--mui-palette-shop-photo);
   --font-display: 'Cormorant Garamond', Georgia, serif;
-}
-
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 1rem/1.55 Inter, Arial, sans-serif;
 }
 
 img {

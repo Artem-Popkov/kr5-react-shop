@@ -1,3 +1,4 @@
+import Button from '@mui/material/Button'
 import { Link } from 'react-router-dom'
 
 export default function NotFoundPage({ productMissing = false }) {
@@ -6,7 +7,7 @@ export default function NotFoundPage({ productMissing = false }) {
       <h1>{productMissing ? 'Товар не найден' : '404 — страница не найдена'}</h1>
       <p>Проверьте адрес или вернитесь к выбору ёлки.</p>
       <div className="page-actions">
-        <Link className="action-link" to="/catalog">Вернуться в каталог</Link>
+        <Button component={Link} to="/catalog" variant="contained">Вернуться в каталог</Button>
       </div>
     </section>
   )

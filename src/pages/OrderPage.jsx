@@ -1,3 +1,7 @@
+import Alert from '@mui/material/Alert'
+import Button from '@mui/material/Button'
+import Paper from '@mui/material/Paper'
+import Stack from '@mui/material/Stack'
 import { useEffect, useState } from 'react'
 import FormField from '../components/FormField.jsx'
 import { readStorage, writeStorage } from '../utils/browserStorage.js'
@@ -54,7 +58,7 @@ export default function OrderPage() {
   }
 
   return (
-    <section className="order-page" aria-labelledby="order-title">
+    <Paper component="section" elevation={0} className="order-page" aria-labelledby="order-title" sx={{ bgcolor: 'shop.panel' }}>
       <h1 id="order-title">Заявка на консультацию</h1>
       <p className="order-page__intro" id="order-draft-help">
         Учебная форма. Черновик сохраняется в этом браузере.
@@ -71,15 +75,13 @@ export default function OrderPage() {
             />
           ))}
         </div>
-        <div className="order-actions">
-          <button className="order-submit" type="submit">Отправить заявку</button>
-          <button className="catalog-reset" type="button" onClick={clearDraft}>Очистить черновик</button>
-        </div>
-        <p className="order-message" role="status">
-          {submission === 'success' && 'Заявка принята. Спасибо!'}
-          {Object.keys(errors).length > 0 && 'Проверьте выделенные поля.'}
-        </p>
+        <Stack className="order-actions" direction="row" sx={{ gap: 1, flexWrap: 'wrap' }}>
+          <Button className="order-submit" variant="contained" type="submit">Отправить заявку</Button>
+          <Button className="catalog-reset" variant="outlined" type="button" onClick={clearDraft}>Очистить черновик</Button>
+        </Stack>
+        {submission === 'success' && <Alert className="order-message" severity="success" role="status">Заявка принята. Спасибо!</Alert>}
+        {Object.keys(errors).length > 0 && <Alert className="order-message" severity="error">Проверьте выделенные поля.</Alert>}
       </form>
-    </section>
+    </Paper>
   )
 }

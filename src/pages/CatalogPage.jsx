@@ -36,7 +36,7 @@ export default function CatalogPage({ onAdd }) {
         <p>Искусственные ёлки, гирлянды и украшения для дома.</p>
       </div>
       {isLoading || error ? (
-        <ProductRequestStatus isLoading={isLoading} error={error} retry={retry} loadingText="Загружаем каталог…" />
+        <ProductRequestStatus isLoading={isLoading} retry={retry} loadingText="Загружаем каталог…" />
       ) : (
         <>
           <CatalogControls

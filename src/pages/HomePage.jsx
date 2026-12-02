@@ -1,3 +1,4 @@
+import Button from '@mui/material/Button'
 import { Link } from 'react-router-dom'
 
 export default function HomePage() {
@@ -7,7 +8,7 @@ export default function HomePage() {
       <div className="home-hero__copy">
         <h1>Найдём ёлку <em>для твоего дома</em></h1>
         <p>Искусственные ёлки, гирлянды и украшения.</p>
-        <Link className="action-link" to="/catalog">Выбрать ёлку</Link>
+        <Button component={Link} to="/catalog" variant="contained">Выбрать ёлку</Button>
       </div>
       <img
         src={`${base}images/hero-800.webp`}

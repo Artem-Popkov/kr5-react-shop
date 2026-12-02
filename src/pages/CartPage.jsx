@@ -1,3 +1,4 @@
+import Button from '@mui/material/Button'
 import { Link } from 'react-router-dom'
 
 export default function CartPage({ addedCount }) {
@@ -8,8 +9,8 @@ export default function CartPage({ addedCount }) {
         <p>Добавлено товаров: <strong>{addedCount}</strong></p>
       ) : <p>Корзина пока пуста.</p>}
       <div className="page-actions">
-        <Link className="action-link" to="/catalog">Перейти в каталог</Link>
-        {addedCount > 0 && <Link className="text-link" to="/order">Оставить заявку</Link>}
+        <Button component={Link} to="/catalog" variant="contained">Перейти в каталог</Button>
+        {addedCount > 0 && <Button component={Link} to="/order" variant="outlined">Оставить заявку</Button>}
       </div>
     </section>
   )

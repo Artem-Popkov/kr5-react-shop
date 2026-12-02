@@ -1,3 +1,4 @@
+import Button from '@mui/material/Button'
 import { useCallback } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { getProductById } from '../api/productsApi.js'
@@ -16,7 +17,7 @@ export default function ProductPage({ onAdd }) {
     return (
       <section className="simple-page page-heading">
         <h1>Карточка товара</h1>
-        <ProductRequestStatus isLoading={isLoading} error={error} retry={retry} loadingText="Загружаем товар…" />
+        <ProductRequestStatus isLoading={isLoading} retry={retry} loadingText="Загружаем товар…" />
       </section>
     )
   }
@@ -56,8 +57,8 @@ export default function ProductPage({ onAdd }) {
             </section>
           )}
           <div className="page-actions">
-            <button type="button" className="action-link" onClick={onAdd} disabled={!product.isAvailable}>Добавить</button>
-            <Link className="text-link" to="/order">Оставить заявку</Link>
+            <Button type="button" variant="contained" onClick={onAdd} disabled={!product.isAvailable}>Добавить</Button>
+            <Button component={Link} to="/order" variant="outlined">Оставить заявку</Button>
           </div>
         </div>
       </article>
