@@ -54,8 +54,8 @@ export default function OrderPage() {
   }
 
   return (
-    <section className="order-page" id="order" aria-labelledby="order-title" tabIndex={-1}>
-      <h2 id="order-title">Заявка на консультацию</h2>
+    <section className="order-page" aria-labelledby="order-title">
+      <h1 id="order-title">Заявка на консультацию</h1>
       <p className="order-page__intro" id="order-draft-help">
         Учебная форма. Черновик сохраняется в этом браузере.
       </p>

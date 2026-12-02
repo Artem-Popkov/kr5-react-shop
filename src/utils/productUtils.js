@@ -1,3 +1,14 @@
+const rubles = new Intl.NumberFormat('ru-RU', {
+  style: 'currency',
+  currency: 'RUB',
+  minimumFractionDigits: 0,
+  maximumFractionDigits: 2,
+})
+
+export function formatProductPrice(price) {
+  return rubles.format(price)
+}
+
 function normalizeSearch(value) {
   return value.trim().toLocaleLowerCase('ru').replaceAll('ё', 'е').replace(/\s+/g, ' ')
 }

@@ -1,23 +1,18 @@
+import { Link } from 'react-router-dom'
 import { categoryLabels } from '../data/products.js'
-import { getProductPrice } from '../utils/productUtils.js'
-
-const rubles = new Intl.NumberFormat('ru-RU', {
-  style: 'currency',
-  currency: 'RUB',
-  minimumFractionDigits: 0,
-  maximumFractionDigits: 2,
-})
+import { formatProductPrice, getProductPrice } from '../utils/productUtils.js'
 
 export default function ProductCard({ product, onAdd }) {
-  const { title, description, category, material, image, smallImage, variants, isAvailable } = product
+  const { id, title, description, category, material, image, smallImage, variants, isAvailable } = product
   const availableHeights = variants?.filter((variant) => variant.available).map((variant) => variant.height) ?? []
   const categoryLabel = material ? `${material} хвоя` : categoryLabels[category]
   const base = import.meta.env.BASE_URL
+  const productPath = `/catalog/${id}`
 
   return (
     <article className="product-card">
       {image && (
-        <div className="product-card__photo">
+        <Link className="product-card__photo" to={productPath} tabIndex={-1} aria-hidden="true">
           <img
             src={`${base}${image}`}
             srcSet={smallImage ? `${base}${smallImage} 240w, ${base}${image} 480w` : undefined}
@@ -26,15 +21,15 @@ export default function ProductCard({ product, onAdd }) {
             loading="lazy"
             decoding="async"
           />
-        </div>
+        </Link>
       )}
       <div className="product-card__body">
         <p className="product-card__category">{categoryLabel}</p>
-        <h3>{title}</h3>
+        <h3><Link to={productPath}>{title}</Link></h3>
         {availableHeights.length > 0 && <p className="product-card__sizes">{availableHeights.join(' / ')} см</p>}
         <p className="product-card__description">{description}</p>
         <div className="product-card__bottom">
-          <strong>{availableHeights.length > 1 ? 'от ' : ''}{rubles.format(getProductPrice(product))}</strong>
+          <strong>{availableHeights.length > 1 ? 'от ' : ''}{formatProductPrice(getProductPrice(product))}</strong>
           <span>{isAvailable ? 'В наличии' : 'Нет в наличии'}</span>
         </div>
         <button

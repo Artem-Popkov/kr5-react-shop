@@ -1,17 +1,21 @@
-export default function Header({ addedCount, onSectionSelect }) {
+import { Link, NavLink } from 'react-router-dom'
+
+export default function Header({ addedCount }) {
   return (
     <header className="site-header">
       <div className="shell site-header__inner">
-        <a className="brand" href="#catalog" onClick={() => onSectionSelect('all')}>
+        <Link className="brand" to="/">
           <img src={`${import.meta.env.BASE_URL}images/mark.svg`} width="40" height="48" alt="" />
           <span>Пора за ёлкой<small>Искусственные ёлки</small></span>
-        </a>
+        </Link>
         <nav className="site-nav" aria-label="Основная навигация">
-          <a href="#catalog-results" onClick={() => onSectionSelect('trees')}>Ёлки</a>
-          <a href="#catalog-results" onClick={() => onSectionSelect('decor')}>Гирлянды и декор</a>
-          <a href="#order">Заявка</a>
+          <NavLink to="/" end>Главная</NavLink>
+          <NavLink to="/catalog">Каталог</NavLink>
+          <NavLink to="/order">Заявка</NavLink>
+          <NavLink className="cart-count" to="/cart">
+            Корзина <strong aria-live="polite">{addedCount}</strong>
+          </NavLink>
         </nav>
-        <p className="cart-count" role="status">Добавлено товаров <strong>{addedCount}</strong></p>
       </div>
     </header>
   )
