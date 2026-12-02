@@ -1,0 +1,1 @@
+import{A as e,et as t}from"./index-BBOVYwqU.js";import{t as n}from"./FavoritesList-CbBNFQHE.js";var r=t();function i(){return(0,r.jsxs)(`section`,{className:`shell section purchase-page`,children:[(0,r.jsx)(e,{className:`text-link`,to:`/catalog`,children:`К каталогу`}),(0,r.jsx)(`h1`,{children:`Избранное`}),(0,r.jsx)(n,{})]})}export{i as default};
