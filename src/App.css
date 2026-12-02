@@ -60,6 +60,14 @@
   min-height: 44px;
 }
 
+.cart-count {
+  margin: 0;
+  padding: .5rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  white-space: nowrap;
+}
+
 .catalog {
   padding-block: clamp(2rem, 6vw, 4.75rem);
 }
@@ -76,14 +84,72 @@
   font-size: clamp(1rem, 2.1vw, 1.2rem);
 }
 
-.products-section {
-  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+.catalog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .75rem 1rem;
+  margin-top: clamp(1.75rem, 5vw, 3rem);
+  padding: clamp(.85rem, 2.5vw, 1.4rem);
+  background: #e9ede4;
+}
+
+.catalog-controls label {
+  flex: 1 1 10rem;
+  display: grid;
+  gap: .3rem;
+  min-width: 0;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+.catalog-controls label:first-child {
+  flex-basis: 14rem;
+}
+
+.catalog-controls input,
+.catalog-controls select,
+.catalog-reset,
+.product-card__add {
+  min-height: 44px;
+  border: 1px solid #87978a;
+  border-radius: .35rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.catalog-controls input,
+.catalog-controls select {
+  width: 100%;
+  padding: .55rem .65rem;
+  font-weight: 400;
+}
+
+.catalog-reset,
+.product-card__add {
+  padding: .45rem .9rem;
+  font-size: .875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.catalog-reset:hover {
+  background: #fffefa;
+}
+
+.catalog-count {
+  margin: 1.25rem 0 1rem;
+  color: var(--muted);
+  font-size: .95rem;
   scroll-margin-top: 1rem;
 }
 
-.products-section h2 {
-  margin: 0 0 1.25rem;
-  font-size: clamp(2rem, 3.8vw, 3rem);
+.products-empty {
+  margin-block: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  color: var(--muted);
 }
 
 .products-grid {
@@ -152,6 +218,24 @@
 .product-card__bottom span {
   color: var(--muted);
   font-size: .8rem;
+}
+
+.product-card__add {
+  align-self: flex-start;
+  margin-top: .35rem;
+  border-color: var(--ink);
+  border-radius: 2rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.product-card__add:hover {
+  background: #305748;
+}
+
+.product-card__add:disabled {
+  opacity: .6;
+  cursor: default;
 }
 
 @media (min-width: 540px) {

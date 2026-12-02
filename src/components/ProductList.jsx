@@ -1,14 +1,13 @@
 import ProductCard from './ProductCard.jsx'
 
-export default function ProductList({ products, id, title }) {
+export default function ProductList({ products, onAdd }) {
+  if (products.length === 0) {
+    return <p className="products-empty">Товары не найдены. Измените запрос или сбросьте фильтры.</p>
+  }
+
   return (
-    <section className="products-section" id={id} aria-labelledby={`${id}-title`}>
-      <h2 id={`${id}-title`}>{title}</h2>
-      {products.length > 0 ? (
-        <div className="products-grid">
-          {products.map((product) => <ProductCard key={product.id} product={product} />)}
-        </div>
-      ) : <p>Товары не найдены.</p>}
-    </section>
+    <div className="products-grid">
+      {products.map((product) => <ProductCard key={product.id} product={product} onAdd={onAdd} />)}
+    </div>
   )
 }
