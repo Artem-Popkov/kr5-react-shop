@@ -110,7 +110,9 @@
 .catalog-controls input,
 .catalog-controls select,
 .catalog-reset,
-.product-card__add {
+.product-card__add,
+.form-field__control,
+.order-submit {
   min-height: 44px;
   border: 1px solid #87978a;
   border-radius: .35rem;
@@ -127,7 +129,8 @@
 }
 
 .catalog-reset,
-.product-card__add {
+.product-card__add,
+.order-submit {
   padding: .45rem .9rem;
   font-size: .875rem;
   font-weight: 600;
@@ -220,7 +223,8 @@
   font-size: .8rem;
 }
 
-.product-card__add {
+.product-card__add,
+.order-submit {
   align-self: flex-start;
   margin-top: .35rem;
   border-color: var(--ink);
@@ -229,7 +233,8 @@
   color: var(--paper);
 }
 
-.product-card__add:hover {
+.product-card__add:hover,
+.order-submit:hover {
   background: #305748;
 }
 
@@ -238,8 +243,83 @@
   cursor: default;
 }
 
+.order-page {
+  width: min(100%, 46rem);
+  margin: clamp(2.5rem, 8vw, 6rem) auto 0;
+  padding: clamp(1rem, 4vw, 2rem);
+  background: #e9ede4;
+  scroll-margin-top: 1rem;
+}
+
+.order-page h2 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.order-page__intro {
+  margin: .6rem 0 1.4rem;
+  color: var(--muted);
+}
+
+.order-fields {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-field {
+  display: grid;
+  align-content: start;
+  gap: .35rem;
+  min-width: 0;
+}
+
+.form-field label {
+  font-weight: 600;
+}
+
+.form-field__control {
+  width: 100%;
+  padding: .55rem .65rem;
+}
+
+textarea.form-field__control {
+  resize: vertical;
+}
+
+.form-field__control[aria-invalid="true"] {
+  border-color: #9a3328;
+}
+
+.form-field__error {
+  margin: 0;
+  color: #842d25;
+  font-size: .9rem;
+}
+
+.order-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+
+.order-submit {
+  margin-top: 0;
+}
+
+.order-message {
+  margin: 0;
+  font-weight: 600;
+}
+
+.order-message:not(:empty) {
+  margin-top: 1rem;
+}
+
 @media (min-width: 540px) {
   .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form-field--wide { grid-column: 1 / -1; }
 }
 
 @media (min-width: 820px) {

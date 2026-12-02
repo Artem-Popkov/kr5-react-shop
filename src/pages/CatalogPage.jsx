@@ -1,18 +1,27 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import CatalogControls from '../components/CatalogControls.jsx'
 import Header from '../components/Header.jsx'
 import ProductList from '../components/ProductList.jsx'
 import { products } from '../data/products.js'
+import { readStorage, writeStorage } from '../utils/browserStorage.js'
 import { getPreparedProducts } from '../utils/productUtils.js'
 
 const materials = [...new Set(products.map((product) => product.material).filter(Boolean))]
+const countKey = 'porazaelkoy-added-count'
 
-export default function CatalogPage() {
+export default function CatalogPage({ children }) {
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState('all')
   const [material, setMaterial] = useState('')
   const [sortType, setSortType] = useState('default')
-  const [addedCount, setAddedCount] = useState(0)
+  const [addedCount, setAddedCount] = useState(() => {
+    const savedCount = readStorage(countKey)
+    return Number.isSafeInteger(savedCount) && savedCount >= 0 ? savedCount : 0
+  })
+
+  useEffect(() => {
+    writeStorage(countKey, addedCount)
+  }, [addedCount])
 
   const availableMaterials = category === 'all' || category === 'trees' ? materials : []
   const visibleProducts = getPreparedProducts(products, { query, category, material, sortType })
@@ -58,6 +67,7 @@ export default function CatalogPage() {
           Найдено {visibleProducts.length} из {products.length}
         </p>
         <ProductList products={visibleProducts} onAdd={() => setAddedCount((count) => count + 1)} />
+        {children}
       </main>
     </>
   )
