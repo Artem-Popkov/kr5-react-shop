@@ -1,11 +1,25 @@
+import { useCallback } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { categoryLabels, products } from '../data/products.js'
+import { getProductById } from '../api/productsApi.js'
+import ProductRequestStatus from '../components/ProductRequestStatus.jsx'
+import { categoryLabels } from '../data/categories.js'
+import { useProductRequest } from '../hooks/useProductRequest.js'
 import { formatProductPrice, getProductPrice } from '../utils/productUtils.js'
 import NotFoundPage from './NotFoundPage.jsx'
 
 export default function ProductPage({ onAdd }) {
   const { productId } = useParams()
-  const product = products.find((item) => item.id === productId)
+  const loadProduct = useCallback((signal) => getProductById(productId, signal), [productId])
+  const { data: product, isLoading, error, retry } = useProductRequest(loadProduct)
+
+  if (isLoading || error) {
+    return (
+      <section className="simple-page page-heading">
+        <h1>Карточка товара</h1>
+        <ProductRequestStatus isLoading={isLoading} error={error} retry={retry} loadingText="Загружаем товар…" />
+      </section>
+    )
+  }
   if (!product) return <NotFoundPage productMissing />
 
   const availableVariants = product.variants?.filter((variant) => variant.available) ?? []

@@ -203,6 +203,17 @@
   color: var(--muted);
 }
 
+.request-status {
+  margin: 1.25rem 0 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.request-status p {
+  margin: 0 0 .75rem;
+}
+
 .products-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

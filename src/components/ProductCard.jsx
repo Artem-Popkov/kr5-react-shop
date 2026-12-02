@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { categoryLabels } from '../data/products.js'
+import { categoryLabels } from '../data/categories.js'
 import { formatProductPrice, getProductPrice } from '../utils/productUtils.js'
 
 export default function ProductCard({ product, onAdd }) {

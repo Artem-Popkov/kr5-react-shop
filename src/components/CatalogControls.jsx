@@ -1,4 +1,4 @@
-import { categoryLabels } from '../data/products.js'
+import { categoryLabels } from '../data/categories.js'
 
 export default function CatalogControls({
   query, category, material, materials, sortType,
