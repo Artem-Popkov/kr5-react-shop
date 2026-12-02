@@ -15,12 +15,23 @@ function normalizeSearch(value) {
 
 export function searchProducts(products, query) {
   const normalizedQuery = normalizeSearch(query)
-  return products.filter((product) => normalizeSearch(product.title).includes(normalizedQuery))
+  const wanted = normalizedQuery.match(/[а-яa-z]+|\d+/g)?.filter((word) => !['с', 'см', 'и', 'у', 'в', 'для', 'по'].includes(word)) ?? []
+  if (!wanted.length) return normalizedQuery ? [] : products
+
+  return products.filter((product) => {
+    const variants = product.variants?.filter((item) => item.available).map((item) => item.height) ?? []
+    const text = normalizeSearch([
+      product.title, product.material, product.description, product.snow ? 'со снегом' : '',
+      product.led ? 'подсветка огни led' : '', ...variants,
+    ].filter(Boolean).join(' '))
+    const terms = text.match(/[а-яa-z]+|\d+/g) ?? []
+    return wanted.every((word) => terms.some((term) => /^\d+$/.test(word) ? term === word : term.startsWith(word)))
+  })
 }
 
 export function filterProductsByCategory(products, category) {
   if (category === 'all') return products
-  if (category === 'decor') return products.filter((product) => product.category !== 'trees')
+  if (category === 'snow' || category === 'led') return products.filter((product) => product[category])
   return products.filter((product) => product.category === category)
 }
 

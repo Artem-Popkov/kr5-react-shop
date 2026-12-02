@@ -32,7 +32,55 @@
     "price": 3900,
     "category": "trees",
     "image": "images/trees/vanessa-480.webp",
-    "smallImage": "images/trees/vanessa-240.webp"
+    "smallImage": "images/trees/vanessa-240.webp",
+    "imageAlt": "Искусственная ёлка «Ванесса голубая», голубоватая хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/vanessa-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/vanessa-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/vanessa-stand.webp",
+        "label": "Подставка",
+        "base": false
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Голубовато-бирюзовые ветви сразу выделяются на светлом фоне. У этой «Ванессы» полностью литая хвоя.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Подставка",
+        "Металлическая"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "sofia",
+      "yarkaya",
+      "elegant",
+      "slim"
+    ]
   },
   {
     "id": "sofia",
@@ -73,7 +121,55 @@
     "price": 5900,
     "category": "trees",
     "image": "images/trees/sofia-480.webp",
-    "smallImage": "images/trees/sofia-240.webp"
+    "smallImage": "images/trees/sofia-240.webp",
+    "imageAlt": "Искусственная ёлка «София», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/sofia-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/sofia-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/sofia-stand.webp",
+        "label": "Подставка",
+        "base": false
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Полностью литая ёлка с плотными ярусами и приглушённым зелёным оттенком. Если хочется густой кроны, но без искусственного снега, начните с этой модели.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Подставка",
+        "Металлическая"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "yarkaya",
+      "elegant",
+      "slim"
+    ]
   },
   {
     "id": "yarkaya",
@@ -108,7 +204,51 @@
     "price": 6900,
     "category": "trees",
     "image": "images/trees/yarkaya-480.webp",
-    "smallImage": "images/trees/yarkaya-240.webp"
+    "smallImage": "images/trees/yarkaya-240.webp",
+    "imageAlt": "Искусственная ёлка «Яркая», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/yarkaya-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/yarkaya-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/yarkaya-base.webp",
+        "label": "Подставка",
+        "base": true
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Светлые зелёные кончики заметно выделяются на фоне более тёмных ветвей. Хвоя комбинированная, из литых веток и ПВХ. На крупном плане хорошо виден переход оттенков.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая + ПВХ"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "elegant",
+      "slim"
+    ]
   },
   {
     "id": "elegant",
@@ -149,7 +289,51 @@
     "price": 5500,
     "category": "trees",
     "image": "images/trees/elegant-480.webp",
-    "smallImage": "images/trees/elegant-240.webp"
+    "smallImage": "images/trees/elegant-240.webp",
+    "imageAlt": "Искусственная ёлка «Элегантная», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/elegant-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/elegant-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/elegant-base.webp",
+        "label": "Подставка",
+        "base": true
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Тёмно-зелёная ёлка с широкими нижними ярусами и комбинированной хвоей. У варианта высотой 210 см крона занимает около 126 см в ширину. Этот размер подойдёт, если вокруг ёлки достаточно свободного места.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая + ПВХ"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "slim"
+    ]
   },
   {
     "id": "slim",
@@ -190,7 +374,51 @@
     "price": 4900,
     "category": "trees",
     "image": "images/trees/slim-480.webp",
-    "smallImage": "images/trees/slim-240.webp"
+    "smallImage": "images/trees/slim-240.webp",
+    "imageAlt": "Искусственная ёлка «Стройная», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/slim-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/slim-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/slim-base.webp",
+        "label": "Подставка",
+        "base": true
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Узкие ярусы вытягивают силуэт вверх, поэтому ёлку проще поставить в угол. При высоте 210 см диаметр около 92 см. В кроне сочетаются литые ветки и ПВХ.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая + ПВХ"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "glow",
@@ -231,7 +459,46 @@
     "price": 9900,
     "category": "trees",
     "image": "images/trees/glow-480.webp",
-    "smallImage": "images/trees/glow-240.webp"
+    "smallImage": "images/trees/glow-240.webp",
+    "imageAlt": "Искусственная ёлка «Сияние LED», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/glow-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/glow-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      }
+    ],
+    "eyebrow": "С ТЁПЛЫМИ ОГНЯМИ",
+    "detailDescription": "Густая зелёная крона с полностью литой хвоей и встроенными огнями. Подойдёт, если хочется начать с уже подсвеченной ёлки и добавить свои игрушки.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "В комплекте"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "classic",
@@ -272,7 +539,51 @@
     "price": 6500,
     "category": "trees",
     "image": "images/trees/classic-480.webp",
-    "smallImage": "images/trees/classic-240.webp"
+    "smallImage": "images/trees/classic-240.webp",
+    "imageAlt": "Искусственная ёлка «Классическая», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/classic-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/classic-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/classic-base.webp",
+        "label": "Подставка",
+        "base": true
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Ровный конус с ярусами, которые постепенно расширяются к основанию. Полностью литая зелёная хвоя и понятный силуэт для тех, кто ищет традиционную ёлку под свою гирлянду.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "blue",
@@ -319,7 +630,46 @@
     "price": 4500,
     "category": "trees",
     "image": "images/trees/blue-480.webp",
-    "smallImage": "images/trees/blue-240.webp"
+    "smallImage": "images/trees/blue-240.webp",
+    "imageAlt": "Искусственная ёлка «Голубая хвоя», голубоватая хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/blue-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/blue-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "У этой полностью литой модели холодный голубовато-зелёный оттенок. На фотографии хвои крупным планом видно, что цвет дают сами иголки, без белого снежного покрытия.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "taiga",
@@ -360,7 +710,51 @@
     "price": 7500,
     "category": "trees",
     "image": "images/trees/taiga-480.webp",
-    "smallImage": "images/trees/taiga-240.webp"
+    "smallImage": "images/trees/taiga-240.webp",
+    "imageAlt": "Искусственная ёлка «Таёжная», зелёная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/taiga-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/taiga-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/taiga-base.webp",
+        "label": "Подставка",
+        "base": true
+      }
+    ],
+    "eyebrow": "ЗЕЛЁНАЯ КЛАССИКА",
+    "detailDescription": "Широкие нижние ветви и более свободные промежутки между ярусами делают силуэт менее правильным и похожим на лесную ель. Хвоя полностью литая.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "snow",
@@ -401,7 +795,46 @@
     "price": 11500,
     "category": "trees",
     "image": "images/trees/snow-480.webp",
-    "smallImage": "images/trees/snow-240.webp"
+    "smallImage": "images/trees/snow-240.webp",
+    "imageAlt": "Искусственная ёлка «Заснеженная», заснеженная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/snow-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/snow-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      }
+    ],
+    "eyebrow": "СНЕЖНАЯ КОЛЛЕКЦИЯ",
+    "detailDescription": "Белое покрытие заметно осветляет крону, а под ним на крупном плане видны зелёные литые веточки. Хороший вариант для тех, кто хочет снежный вид и собирается использовать свою гирлянду.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "frost",
@@ -442,7 +875,46 @@
     "price": 13900,
     "category": "trees",
     "image": "images/trees/frost-480.webp",
-    "smallImage": "images/trees/frost-240.webp"
+    "smallImage": "images/trees/frost-240.webp",
+    "imageAlt": "Искусственная ёлка «Иней», заснеженная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/frost-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/frost-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      }
+    ],
+    "eyebrow": "СНЕЖНАЯ КОЛЛЕКЦИЯ",
+    "detailDescription": "Густые заснеженные ветви образуют плотные ярусы. На крупном плане видно белое покрытие и тёмные участки хвои между ветками. Хвоя полностью литая.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "Нет"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "snowlight",
@@ -471,7 +943,46 @@
     "price": 16500,
     "category": "trees",
     "image": "images/trees/snowlight-480.webp",
-    "smallImage": "images/trees/snowlight-240.webp"
+    "smallImage": "images/trees/snowlight-240.webp",
+    "imageAlt": "Искусственная ёлка «Заснеженная LED», заснеженная хвоя, вид целиком",
+    "photos": [
+      {
+        "image": "images/trees/snowlight-480.webp",
+        "label": "Ёлка целиком",
+        "base": false
+      },
+      {
+        "image": "images/trees/details/snowlight-branch.webp",
+        "label": "Хвоя",
+        "base": false
+      }
+    ],
+    "eyebrow": "СНЕЖНАЯ КОЛЛЕКЦИЯ",
+    "detailDescription": "На заснеженных литых ветках видны тёплые точки встроенной подсветки. Выбирайте эту модель, если хочется совместить светлую крону и готовые огни.",
+    "facts": [
+      [
+        "Хвоя",
+        "Литая"
+      ],
+      [
+        "Подсветка",
+        "В комплекте"
+      ],
+      [
+        "Страна производства",
+        "Беларусь"
+      ],
+      [
+        "Гарантия магазина",
+        "5 лет"
+      ]
+    ],
+    "relatedIds": [
+      "vanessa",
+      "sofia",
+      "yarkaya",
+      "elegant"
+    ]
   },
   {
     "id": "dew",
@@ -481,7 +992,9 @@
     "image": "images/accessories/dew.webp",
     "source": "https://elki-palki.pro/assets/products/7aa56ed6f7a34186408ef0a6.webp",
     "description": "10 м · без пульта",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Гирлянда «Роса»",
+    "detailDescription": "10 м · без пульта"
   },
   {
     "id": "stars",
@@ -491,7 +1004,9 @@
     "image": "images/accessories/stars.webp",
     "source": "https://elki-palki.pro/assets/products/468fe349d6e66b11d358bbd2.webp",
     "description": "3 м · 12 звёзд",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Гирлянда «Звёзды»",
+    "detailDescription": "3 м · 12 звёзд"
   },
   {
     "id": "wreath-pvc",
@@ -501,7 +1016,9 @@
     "image": "images/accessories/wreath-pvc.webp",
     "source": "https://elki-palki.pro/assets/products/3e67dad82dc8528eac628ce0.webp",
     "description": "Плёночная хвоя · Беларусь",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Венок с хвоей ПВХ",
+    "detailDescription": "Плёночная хвоя · Беларусь"
   },
   {
     "id": "wreath-cast",
@@ -511,7 +1028,9 @@
     "image": "images/accessories/wreath-cast.webp",
     "source": "https://elki-palki.pro/assets/products/4a5565cb375bf9980bcb364e.webp",
     "description": "Литая хвоя · Беларусь",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Литой хвойный венок",
+    "detailDescription": "Литая хвоя · Беларусь"
   },
   {
     "id": "baubles",
@@ -521,7 +1040,9 @@
     "image": "images/accessories/baubles.webp",
     "source": "https://elki-palki.pro/assets/products/2337b4287a9f77da8b648fbf.webp",
     "description": "24 шара в наборе",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Набор ёлочных шаров",
+    "detailDescription": "24 шара в наборе"
   },
   {
     "id": "gingerbread",
@@ -531,7 +1052,9 @@
     "image": "images/accessories/gingerbread.webp",
     "source": "https://elki-palki.pro/assets/products/caa04e4c95b3567b8170acb7.webp",
     "description": "1 украшение",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Ёлочная игрушка «Пряник»",
+    "detailDescription": "1 украшение"
   },
   {
     "id": "gnome",
@@ -541,7 +1064,9 @@
     "image": "images/accessories/gnome.webp",
     "source": "https://elki-palki.pro/assets/products/605faa7c3a3d7d13e4881db7.webp",
     "description": "Высота 47 см",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Новогодний гном",
+    "detailDescription": "Высота 47 см"
   },
   {
     "id": "deer",
@@ -551,6 +1076,8 @@
     "image": "images/accessories/deer.webp",
     "source": "https://elki-palki.pro/assets/products/a18a439ccd78bef7d72c10ca.webp",
     "description": "Высота 48 см",
-    "isAvailable": true
+    "isAvailable": true,
+    "imageAlt": "Фигурка оленя",
+    "detailDescription": "Высота 48 см"
   }
 ]

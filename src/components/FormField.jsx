@@ -1,25 +1,14 @@
-import TextField from '@mui/material/TextField'
+import Box from '@mui/material/Box'
 
-export default function FormField({
-  label, name, value, onChange, error, type = 'text', autoComplete, multiline, maxLength, required,
-}) {
+export default function FormField({ label, name, value, onChange, error, multiline, className = '', ...props }) {
+  const id = name
+  const Control = multiline ? 'textarea' : 'input'
   return (
-    <TextField
-      className={multiline ? 'form-field form-field--wide' : 'form-field'}
-      id={`order-${name}`}
-      name={name}
-      label={label}
-      type={type}
-      autoComplete={autoComplete}
-      multiline={multiline}
-      rows={multiline ? 4 : undefined}
-      slotProps={{ htmlInput: { maxLength } }}
-      value={value}
-      onChange={onChange}
-      error={Boolean(error)}
-      helperText={error}
-      required={required}
-      fullWidth
-    />
+    <Box className={`field ${className}`}>
+      <label htmlFor={id}>{label}</label>
+      <Control {...props} id={id} name={name} value={value} onChange={onChange}
+        aria-invalid={Boolean(error)} aria-describedby={error ? `${id}-error` : undefined} />
+      {error && <small className="shop-order-error" id={`${id}-error`}>{error}</small>}
+    </Box>
   )
 }

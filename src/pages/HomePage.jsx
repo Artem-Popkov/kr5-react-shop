@@ -1,22 +1,9 @@
-import Button from '@mui/material/Button'
-import { Link } from 'react-router-dom'
+import { getProducts } from '../api/productsApi.js'
+import Hero from '../components/Hero.jsx'
+import HomeSections from '../content/HomeSections.jsx'
+import { useProductRequest } from '../hooks/useProductRequest.js'
 
 export default function HomePage() {
-  const base = import.meta.env.BASE_URL
-  return (
-    <section className="home-hero">
-      <div className="home-hero__copy">
-        <h1>Найдём ёлку <em>для твоего дома</em></h1>
-        <p>Искусственные ёлки, гирлянды и украшения.</p>
-        <Button component={Link} to="/catalog" variant="contained">Выбрать ёлку</Button>
-      </div>
-      <img
-        src={`${base}images/hero-800.webp`}
-        srcSet={`${base}images/hero-800.webp 800w, ${base}images/hero-1600.webp 1600w`}
-        sizes="(min-width: 760px) 60vw, 100vw"
-        alt=""
-        fetchPriority="high"
-      />
-    </section>
-  )
+  const { data } = useProductRequest(getProducts)
+  return <><Hero /><HomeSections products={data ?? []} /></>
 }

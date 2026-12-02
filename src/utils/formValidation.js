@@ -1,4 +1,4 @@
-export function validateOrderForm(formData) {
+export function validateOrderForm(formData, { phoneRequired = true } = {}) {
   const errors = {}
   const name = formData.name.trim()
   const email = formData.email.trim()
@@ -9,7 +9,7 @@ export function validateOrderForm(formData) {
   if (!/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(email)) {
     errors.email = 'Введите электронную почту в формате name@example.ru.'
   }
-  if (!/^\+?[\d\s()-]+$/.test(phone) || phone.replace(/\D/g, '').length < 6) {
+  if ((phoneRequired || phone) && (!/^\+?[\d\s()-]+$/.test(phone) || phone.replace(/\D/g, '').length < 6)) {
     errors.phone = 'Введите номер телефона, в котором не меньше шести цифр.'
   }
   if (comment && comment.length < 10) {

@@ -5,4 +5,7 @@ import { defineConfig } from 'vite'
 export default defineConfig(({ mode }) => ({
   base: mode === 'pages' ? './' : '/',
   plugins: [react()],
+  server: {
+    proxy: { '/api': process.env.SHOP_GO_URL || 'http://127.0.0.1:8769' },
+  },
 }))

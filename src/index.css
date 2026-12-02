@@ -1,68 +1,12 @@
-@font-face {
-  font-family: 'Cormorant Garamond';
-  src: url('./assets/fonts/cormorant-normal-cyrillic.woff2') format('woff2');
-  font-weight: 600;
-  font-display: swap;
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-
-@font-face {
-  font-family: 'Cormorant Garamond';
-  src: url('./assets/fonts/cormorant-normal-latin.woff2') format('woff2');
-  font-weight: 600;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: Inter;
-  src: url('./assets/fonts/inter-normal-cyrillic.woff2') format('woff2');
-  font-weight: 400 700;
-  font-display: swap;
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-
-@font-face {
-  font-family: Inter;
-  src: url('./assets/fonts/inter-normal-latin.woff2') format('woff2');
-  font-weight: 400 700;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-:root {
-  --paper: var(--mui-palette-background-default);
-  --ink: var(--mui-palette-text-primary);
-  --muted: var(--mui-palette-text-secondary);
-  --line: var(--mui-palette-divider);
-  --panel: var(--mui-palette-shop-panel);
-  --accent: var(--mui-palette-shop-focus);
-  --photo-background: var(--mui-palette-shop-photo);
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-}
-
-img {
-  display: block;
-  max-width: 100%;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-  text-underline-offset: .26em;
-}
-
-:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 4px;
-}
-
-h1, h2, h3 {
-  font-family: var(--font-display);
-  font-weight: 600;
-  line-height: 1.05;
+/* React additions shared by the original storefront layouts. */
+#main:focus { outline: none; }
+.store-tools button:focus-visible { outline: 3px solid var(--focus, #9b6836); outline-offset: 3px; }
+.shop-request { margin-top: 1.25rem; }
+.shop-receipt { display: grid; gap: .35rem; }
+.shop-order-errors { margin-block: 1rem; }
+.shop-order-error { font-size: .85rem; color: var(--error, #922f25); }
+html[data-theme=dark] .shop-order-error { color: #ffbeb6; }
+.order-form [aria-invalid="true"] { border-color: #922f25; }
+@media (max-width: 639px) {
+  .home-preview .site-header.MuiAppBar-root { width: auto; }
 }
